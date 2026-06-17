@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Como eu trabalho · Lucas Lima, Personal Trainer</title>
-<meta name="description" content="Como o personal trainer Lucas Lima atende: método em 3 fases, olhar postural e funcional, processo e ferramentas. Apresentação para parceria com nutrição." />
+<meta name="description" content="Como o personal trainer Lucas Lima atende: avaliação postural e funcional, método em 3 fases, ferramentas próprias, atendimento humanizado e protocolos. Apresentação para parceria com nutrição." />
 
 <!-- Meta Pixel Performix -->
 <script>
@@ -103,7 +103,7 @@ src="https://www.facebook.com/tr?id=264800457918824&ev=PageView&noscript=1"/></n
   .belief p{margin:0;font-size:.97rem}
 
   /* METHOD PHASES */
-  .phases{counter-reset:phase;display:flex;flex-direction:column;gap:0;margin:6px 0 26px}
+  .phases{counter-reset:phase;display:flex;flex-direction:column;gap:0;margin:6px 0 20px}
   .phase{position:relative;padding:18px 0 18px 56px;border-bottom:1px solid var(--line)}
   .phase:last-child{border-bottom:none}
   .phase::before{counter-increment:phase;content:counter(phase);
@@ -129,11 +129,31 @@ src="https://www.facebook.com/tr?id=264800457918824&ev=PageView&noscript=1"/></n
   .step b{font-family:'Sora',sans-serif;color:var(--ink);display:block;margin-bottom:2px}
   .step p{margin:0;font-size:.96rem}
 
-  /* TOOL HIGHLIGHT */
-  .tool{background:linear-gradient(135deg,rgba(124,58,237,.18),rgba(109,40,217,.06));
+  /* CALLOUT */
+  .callout{background:linear-gradient(135deg,rgba(124,58,237,.18),rgba(109,40,217,.06));
     border:1px solid rgba(167,139,250,.28);border-radius:20px;padding:30px 28px}
-  .tool .tag{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;
+  .callout .tag{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;
     color:var(--violet-2);font-weight:700}
+  .callout p:last-child{margin-bottom:0}
+
+  /* TOOLSET */
+  .toolset{display:flex;flex-direction:column;gap:16px;margin-top:8px}
+  .toolcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 24px}
+  .toolcard .tag{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--violet-2);font-weight:700}
+  .toolcard h3{font-family:'Sora',sans-serif;font-size:1.18rem;color:var(--ink);
+    margin:6px 0 8px;font-weight:700}
+  .toolcard p{margin:0;font-size:.97rem}
+
+  /* PRODUCTS */
+  .products{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+  .prod{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .prod b{font-family:'Sora',sans-serif;color:var(--ink);font-size:.97rem;font-weight:600}
+  .prod small{display:block;color:var(--ink-faint);font-size:.8rem;font-weight:400;margin-top:2px}
+  .price{font-family:'Sora',sans-serif;color:var(--violet-2);font-weight:700;font-size:.9rem;
+    background:rgba(124,58,237,.16);border:1px solid var(--line);border-radius:999px;
+    padding:5px 12px;white-space:nowrap}
 
   /* PARTNER */
   .partner{background:var(--bg-2);border:1px solid var(--line);border-radius:20px;
@@ -156,6 +176,7 @@ src="https://www.facebook.com/tr?id=264800457918824&ev=PageView&noscript=1"/></n
     .stats{grid-template-columns:1fr;gap:10px}
     .stat{display:flex;align-items:center;justify-content:center;gap:12px;text-align:left}
     .stat span{margin-top:0}
+    .products{grid-template-columns:1fr}
     header.hero{padding:72px 0 40px}
   }
 </style>
@@ -202,29 +223,33 @@ src="https://www.facebook.com/tr?id=264800457918824&ev=PageView&noscript=1"/></n
   </section>
 
   <section>
-    <span class="num">03 / MINHA ESPECIALIDADE</span>
-    <h2>Olhar postural e funcional</h2>
-    <p class="intro">Antes de pensar em carga, eu olho como a pessoa se move.</p>
-    <p>Glúteo que parou de ativar, dor de quadril e de coluna, postura travada, um lado mais forte que o outro. É isso que eu busco corrigir primeiro, porque costuma ser exatamente o que está segurando o resultado de todo o resto.</p>
+    <span class="num">03 / COMO EU AVALIO</span>
+    <h2>Postural, funcional e a vida real</h2>
+    <p class="intro">Meu olhar tem duas partes, e as duas vêm antes de qualquer carga.</p>
+    <p>A <strong>postural</strong> é a parte técnica: como a pessoa se move, glúteo que parou de ativar, dor de quadril e de coluna, postura travada, um lado mais forte que o outro. É o que costuma estar segurando o resultado de todo o resto.</p>
+    <p>A <strong>funcional</strong>, pra mim, é olhar a vida dela de verdade: a rotina, os hábitos, quanto tempo ela tem, como anda o sono, onde e quando ela consegue treinar. Não adianta montar o treino perfeito que não cabe no dia da pessoa.</p>
+    <p>Por isso eu me adapto ao perfil de cada aluno. Não tenho um plano padrão que serve pra todo mundo.</p>
   </section>
 
   <section>
     <span class="num">04 / O MÉTODO</span>
     <h2>Ciclos de um mês, em três fases</h2>
+    <p>Eu trabalho em ciclos de um mês, sempre na mesma ordem: primeiro arrumo o que está errado, depois construo em cima.</p>
     <div class="phases">
       <div class="phase">
         <h3>Realinhamento</h3>
-        <p>Tirar a dor do caminho e reativar o que está desligado.</p>
+        <p>Tirar a dor do caminho, reativar o que está desligado e corrigir as disfunções. É a base de tudo.</p>
       </div>
       <div class="phase">
         <h3>Intensificação</h3>
-        <p>Subir carga e volume com segurança, agora que a base está firme.</p>
+        <p>Com o corpo já funcionando bem, eu subo carga e volume. É aqui que entram o emagrecimento e os resultados estéticos, agora com segurança.</p>
       </div>
       <div class="phase">
         <h3>Consolidação</h3>
         <p>Fixar o ganho e preparar o ciclo seguinte.</p>
       </div>
     </div>
+    <p>A estética e o emagrecimento quase sempre vêm. Eu só não começo por aí, porque construir em cima de uma disfunção é o que faz a pessoa travar ou se machucar lá na frente.</p>
     <div class="rmv">
       <p style="margin-bottom:0">Tudo dentro do que eu chamo de <b>Rotina Mínima Viável</b>: 30 minutos, 3 vezes por semana, em horário fixo. A divisão fica em 70% força, 20% mobilidade e 10% respiração. É o suficiente pra caber numa vida ocupada e ainda dar resultado de verdade.</p>
     </div>
@@ -258,16 +283,63 @@ src="https://www.facebook.com/tr?id=264800457918824&ev=PageView&noscript=1"/></n
   </section>
 
   <section>
-    <span class="num">06 / A FERRAMENTA QUE EU ENTREGO</span>
-    <div class="tool">
-      <span class="tag">Diferencial</span>
-      <h2 style="margin-top:10px">Uma calculadora pra acabar com o chute</h2>
-      <p style="margin-bottom:0">Todo aluno meu recebe uma calculadora que diz exatamente quanto peso pegar em cada exercício, quanto de volume fazer e quanto de cardio. Acaba com o achismo na hora do treino, que é onde muita gente trava e desanima.</p>
+    <span class="num">06 / ATENDIMENTO</span>
+    <h2>Vagas de 10 em 10, de propósito</h2>
+    <div class="callout">
+      <span class="tag">O mais humano possível</span>
+      <p style="margin-top:10px;margin-bottom:0">Eu busco o atendimento mais próximo que dá, e isso tem um limite prático: eu abro vagas de 10 em 10 alunos por mês. Assim eu consigo olhar cada pessoa de perto, responder rápido e ajustar o plano sem ninguém virar só mais um nome numa lista.</p>
     </div>
   </section>
 
   <section>
-    <span class="num">07 / ONDE VOCÊ ENTRA</span>
+    <span class="num">07 / AS FERRAMENTAS QUE EU ENTREGO</span>
+    <h2>O aluno nunca fica no escuro</h2>
+    <p>Junto do plano, ele recebe ferramentas que eu mesmo criei pra tirar o achismo do caminho.</p>
+    <div class="toolset">
+      <div class="toolcard">
+        <span class="tag">Calculadora de treino</span>
+        <h3>Acaba com o chute na hora de treinar</h3>
+        <p>Diz exatamente quanto peso pegar em cada exercício e quando é hora de subir a carga. Calcula também a tonelagem (o volume total da sessão), as zonas de batimento cardíaco, um treino de cardio pronto, o ritmo de prova, o VO2máx, as calorias gastas e o IMC. A pessoa para de adivinhar e passa a treinar com número.</p>
+      </div>
+      <div class="toolcard">
+        <span class="tag">Bússola do Ciclo</span>
+        <h3>Treino que respeita o ciclo menstrual</h3>
+        <p>Pras alunas. A partir do primeiro dia da última menstruação, ela mostra em que fase o corpo está hoje e o que fazer com isso: o treino do dia, se é hora de subir ou aliviar a carga, a prioridade na alimentação e o que esperar do corpo naquela fase. Tem um check-in diário de energia, sono, dor e humor que ajusta o veredito, então num dia ruim ela já recebe um treino mais leve.</p>
+      </div>
+      <div class="toolcard">
+        <span class="tag">EU vs EU</span>
+        <h3>Um jogo pra segurar a constância</h3>
+        <p>O aluno registra treino, sono, passos, alimentação e água, ganha pontos por cada hábito e cumpre a missão da semana. Ele manda a foto da prova e eu valido. Vira uma gamificação que segura a pessoa nos dias em que a vontade some, e ainda me deixa acompanhar de perto os hábitos dela.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="num">08 / EM BREVE</span>
+    <h2>Ciclo Zero, programa grátis de 30 dias</h2>
+    <div class="callout">
+      <span class="tag">Começa logo depois da Copa</span>
+      <p style="margin-top:10px">Vou abrir o Ciclo Zero: um programa gratuito de 30 dias focado em emagrecimento, pra quem quer voltar a se mexer sem peso na consciência e sem gastar nada.</p>
+      <p style="margin-bottom:0">É a porta de entrada pra quem ainda não está pronto pra uma consultoria. Se você atender alguém nesse momento mais inicial, é um bom primeiro passo pra indicar.</p>
+    </div>
+  </section>
+
+  <section>
+    <span class="num">09 / MEUS PROTOCOLOS</span>
+    <h2>Planos prontos, pra quem já tem autonomia</h2>
+    <p>Além da consultoria, eu tenho alguns protocolos que montei sozinho, com o meu método, pra resolver dores e objetivos específicos. Não é acompanhamento, é um plano pronto pra pessoa seguir por conta. Pra quem já tem uma boa autonomia de treino, o resultado costuma ser bem satisfatório.</p>
+    <div class="products">
+      <div class="prod"><b>Coluna Blindada<small>dor de coluna</small></b><span class="price">€19</span></div>
+      <div class="prod"><b>Joelho Blindado<small>dor de joelho</small></b><span class="price">€19</span></div>
+      <div class="prod"><b>Reset Postural<small>postura</small></b><span class="price">€19</span></div>
+      <div class="prod"><b>Seca Tudo<small>emagrecimento</small></b><span class="price">€19</span></div>
+      <div class="prod"><b>Protocolo Glúteo<small>glúteo</small></b><span class="price">€9</span></div>
+      <div class="prod"><b>Treino Express<small>plano em PDF em 72h</small></b><span class="price">€7</span></div>
+    </div>
+  </section>
+
+  <section>
+    <span class="num">10 / ONDE VOCÊ ENTRA</span>
     <h2>A outra metade do resultado</h2>
     <div class="partner">
       <p>Eu cuido do movimento. A alimentação é a outra metade do resultado, e essa parte é a sua.</p>
