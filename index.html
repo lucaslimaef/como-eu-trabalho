@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Como eu trabalho · Lucas Lima, Personal Trainer</title>
+<meta name="description" content="Como o personal trainer Lucas Lima atende: método em 3 fases, olhar postural e funcional, processo e ferramentas. Apresentação para parceria com nutrição." />
+
+<!-- Meta Pixel Performix -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '264800457918824');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=264800457918824&ev=PageView&noscript=1"/></noscript>
+<!-- Fim Meta Pixel -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#0b0a1a;
+    --bg-2:#13112b;
+    --ink:#ecebf7;
+    --ink-soft:#b6b2d4;
+    --ink-faint:#7f7aa3;
+    --violet:#7c3aed;
+    --violet-2:#a78bfa;
+    --violet-3:#6d28d9;
+    --line:rgba(167,139,250,.16);
+    --card:rgba(124,58,237,.07);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:
+      radial-gradient(1100px 700px at 80% -10%, rgba(124,58,237,.22), transparent 60%),
+      radial-gradient(900px 600px at -10% 30%, rgba(109,40,217,.18), transparent 55%),
+      var(--bg);
+    color:var(--ink);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 26px}
+
+  /* HERO */
+  header.hero{padding:96px 0 60px}
+  .eyebrow{
+    font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--violet-2);font-weight:600;margin-bottom:26px;
+    display:flex;align-items:center;gap:12px;
+  }
+  .eyebrow::before{content:"";width:34px;height:2px;border-radius:2px;
+    background:linear-gradient(90deg,var(--violet-2),transparent)}
+  h1{
+    font-family:'Sora',sans-serif;font-weight:800;
+    font-size:clamp(2.6rem,8vw,4.4rem);line-height:1.02;
+    letter-spacing:-.02em;margin-bottom:24px;
+  }
+  h1 span{
+    background:linear-gradient(120deg,var(--violet-2),#c4b5fd);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .lead{font-size:1.16rem;color:var(--ink-soft);max-width:60ch}
+
+  /* SECTIONS */
+  section{padding:46px 0;border-top:1px solid var(--line)}
+  .num{font-family:'Sora',sans-serif;font-size:.82rem;color:var(--violet-2);
+    font-weight:700;letter-spacing:.12em;margin-bottom:14px;display:block}
+  h2{font-family:'Sora',sans-serif;font-weight:700;
+    font-size:clamp(1.5rem,4.5vw,2.1rem);letter-spacing:-.01em;
+    line-height:1.15;margin-bottom:20px}
+  p{color:var(--ink-soft);margin-bottom:16px}
+  p.intro{color:var(--ink);font-size:1.06rem}
+  strong{color:var(--ink);font-weight:600}
+
+  /* STATS */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:22px 16px;text-align:center}
+  .stat b{font-family:'Sora',sans-serif;display:block;font-size:1.9rem;
+    font-weight:800;color:var(--violet-2);line-height:1}
+  .stat span{display:block;font-size:.82rem;color:var(--ink-faint);margin-top:8px}
+
+  /* BELIEF CARDS */
+  .beliefs{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+  .belief{background:linear-gradient(180deg,rgba(124,58,237,.10),rgba(124,58,237,.02));
+    border:1px solid var(--line);border-left:3px solid var(--violet);
+    border-radius:14px;padding:20px 22px}
+  .belief b{font-family:'Sora',sans-serif;color:var(--ink);font-size:1.05rem;
+    display:block;margin-bottom:6px}
+  .belief p{margin:0;font-size:.97rem}
+
+  /* METHOD PHASES */
+  .phases{counter-reset:phase;display:flex;flex-direction:column;gap:0;margin:6px 0 26px}
+  .phase{position:relative;padding:18px 0 18px 56px;border-bottom:1px solid var(--line)}
+  .phase:last-child{border-bottom:none}
+  .phase::before{counter-increment:phase;content:counter(phase);
+    position:absolute;left:0;top:16px;width:38px;height:38px;border-radius:50%;
+    display:grid;place-items:center;font-family:'Sora',sans-serif;font-weight:700;
+    color:#fff;background:linear-gradient(135deg,var(--violet),var(--violet-3));
+    font-size:1rem}
+  .phase h3{font-family:'Sora',sans-serif;font-size:1.08rem;color:var(--ink);
+    margin-bottom:2px;font-weight:600}
+  .phase p{margin:0;font-size:.96rem}
+  .rmv{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:22px 24px;margin-top:6px}
+  .rmv b{color:var(--violet-2)}
+
+  /* TIMELINE */
+  .timeline{position:relative;margin-top:10px;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;
+    background:linear-gradient(180deg,var(--violet),rgba(124,58,237,.05))}
+  .step{position:relative;padding:0 0 26px 4px}
+  .step:last-child{padding-bottom:0}
+  .step::before{content:"";position:absolute;left:-26px;top:6px;width:12px;height:12px;
+    border-radius:50%;background:var(--violet-2);box-shadow:0 0 0 4px rgba(124,58,237,.18)}
+  .step b{font-family:'Sora',sans-serif;color:var(--ink);display:block;margin-bottom:2px}
+  .step p{margin:0;font-size:.96rem}
+
+  /* TOOL HIGHLIGHT */
+  .tool{background:linear-gradient(135deg,rgba(124,58,237,.18),rgba(109,40,217,.06));
+    border:1px solid rgba(167,139,250,.28);border-radius:20px;padding:30px 28px}
+  .tool .tag{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--violet-2);font-weight:700}
+
+  /* PARTNER */
+  .partner{background:var(--bg-2);border:1px solid var(--line);border-radius:20px;
+    padding:34px 30px}
+  .partner p:last-child{margin-bottom:0}
+
+  /* CONTACT */
+  footer{padding:54px 0 80px;border-top:1px solid var(--line);text-align:center}
+  .sig{font-family:'Sora',sans-serif;font-weight:700;font-size:1.3rem;color:var(--ink)}
+  .role{color:var(--ink-faint);font-size:.92rem;margin-bottom:22px}
+  .contacts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .contacts a{display:inline-flex;align-items:center;gap:8px;
+    text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem;
+    background:var(--card);border:1px solid var(--line);border-radius:999px;
+    padding:11px 20px;transition:.18s}
+  .contacts a:hover{border-color:var(--violet-2);background:rgba(124,58,237,.16);
+    transform:translateY(-2px)}
+
+  @media (max-width:520px){
+    .stats{grid-template-columns:1fr;gap:10px}
+    .stat{display:flex;align-items:center;justify-content:center;gap:12px;text-align:left}
+    .stat span{margin-top:0}
+    header.hero{padding:72px 0 40px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">Personal Trainer · Monção e online</div>
+    <h1>Como eu <span>trabalho</span></h1>
+    <p class="lead">Oi! Fiz essa página rápida pra você entender como eu atendo no dia a dia. Assim, se a gente pegar o mesmo aluno, já estamos falando a mesma língua desde o começo.</p>
+  </header>
+
+  <section>
+    <span class="num">01 / QUEM TE ESCREVE</span>
+    <h2>Sou o Lucas</h2>
+    <p class="intro">Trabalho com treino há 10 anos e já passei de 500 alunos. A maioria chega comigo cansada de tentar: já fez academia, já baixou app, já recebeu aquela planilha genérica de alguém. Nada ficou de pé.</p>
+    <p>Quase sempre o problema não é a pessoa. É o método que ela usou.</p>
+    <div class="stats">
+      <div class="stat"><b>10</b><span>anos de profissão</span></div>
+      <div class="stat"><b>+500</b><span>alunos atendidos</span></div>
+      <div class="stat"><b>92%</b><span>seguem após 6 meses</span></div>
+    </div>
+  </section>
+
+  <section>
+    <span class="num">02 / O QUE EU ACREDITO</span>
+    <h2>O jeito como eu penso o treino</h2>
+    <div class="beliefs">
+      <div class="belief">
+        <b>Não é falta de tempo, é falta de sistema.</b>
+        <p>A maioria não para por preguiça. Para porque o treino nunca coube na rotina dela. Quando cabe, a pessoa segue.</p>
+      </div>
+      <div class="belief">
+        <b>Dor que vai e volta quase nunca é desgaste.</b>
+        <p>Na maior parte das vezes é desuso, músculo que parou de trabalhar. Não é idade, e não é pra conviver com ela.</p>
+      </div>
+      <div class="belief">
+        <b>Consistência nota 7 ganha de perfeição nota 10.</b>
+        <p>Seis meses de treino constante entregam muito mais que três semanas perfeitas que a pessoa não sustenta.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="num">03 / MINHA ESPECIALIDADE</span>
+    <h2>Olhar postural e funcional</h2>
+    <p class="intro">Antes de pensar em carga, eu olho como a pessoa se move.</p>
+    <p>Glúteo que parou de ativar, dor de quadril e de coluna, postura travada, um lado mais forte que o outro. É isso que eu busco corrigir primeiro, porque costuma ser exatamente o que está segurando o resultado de todo o resto.</p>
+  </section>
+
+  <section>
+    <span class="num">04 / O MÉTODO</span>
+    <h2>Ciclos de um mês, em três fases</h2>
+    <div class="phases">
+      <div class="phase">
+        <h3>Realinhamento</h3>
+        <p>Tirar a dor do caminho e reativar o que está desligado.</p>
+      </div>
+      <div class="phase">
+        <h3>Intensificação</h3>
+        <p>Subir carga e volume com segurança, agora que a base está firme.</p>
+      </div>
+      <div class="phase">
+        <h3>Consolidação</h3>
+        <p>Fixar o ganho e preparar o ciclo seguinte.</p>
+      </div>
+    </div>
+    <div class="rmv">
+      <p style="margin-bottom:0">Tudo dentro do que eu chamo de <b>Rotina Mínima Viável</b>: 30 minutos, 3 vezes por semana, em horário fixo. A divisão fica em 70% força, 20% mobilidade e 10% respiração. É o suficiente pra caber numa vida ocupada e ainda dar resultado de verdade.</p>
+    </div>
+  </section>
+
+  <section>
+    <span class="num">05 / COMO É NA PRÁTICA</span>
+    <h2>O passo a passo do atendimento</h2>
+    <div class="timeline">
+      <div class="step">
+        <b>Dia 0</b>
+        <p>Anamnese completa, fotos de postura (frente, costas e lateral), foto do lugar onde a pessoa treina e a biometria.</p>
+      </div>
+      <div class="step">
+        <b>Em até 48 horas</b>
+        <p>Entrego o plano, sempre explicando o porquê de cada escolha. A pessoa entende o que está fazendo, não recebe uma lista solta.</p>
+      </div>
+      <div class="step">
+        <b>No dia a dia</b>
+        <p>O treino fica num app, com vídeo de cada exercício.</p>
+      </div>
+      <div class="step">
+        <b>Semanas 1 e 4</b>
+        <p>Check-in pelo WhatsApp pra ver como está indo e ajustar o que precisa.</p>
+      </div>
+      <div class="step">
+        <b>A cada mês</b>
+        <p>Reavaliação por vídeo pra corrigir o rumo e fechar o ciclo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="num">06 / A FERRAMENTA QUE EU ENTREGO</span>
+    <div class="tool">
+      <span class="tag">Diferencial</span>
+      <h2 style="margin-top:10px">Uma calculadora pra acabar com o chute</h2>
+      <p style="margin-bottom:0">Todo aluno meu recebe uma calculadora que diz exatamente quanto peso pegar em cada exercício, quanto de volume fazer e quanto de cardio. Acaba com o achismo na hora do treino, que é onde muita gente trava e desanima.</p>
+    </div>
+  </section>
+
+  <section>
+    <span class="num">07 / ONDE VOCÊ ENTRA</span>
+    <h2>A outra metade do resultado</h2>
+    <div class="partner">
+      <p>Eu cuido do movimento. A alimentação é a outra metade do resultado, e essa parte é a sua.</p>
+      <p>Te mostrei meu processo justamente por isso: quando o aluno é nosso, ele ouve a mesma lógica dos dois lados, e a evolução vem muito mais rápido. Acho que dá pra fazer um trabalho bonito juntos.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="sig">Lucas Lima</div>
+    <div class="role">Personal Trainer · Monção e online</div>
+    <div class="contacts">
+      <a href="https://wa.me/351960259288" target="_blank" rel="noopener">WhatsApp +351 960 259 288</a>
+      <a href="https://instagram.com/personaltrainerlucaslima" target="_blank" rel="noopener">@personaltrainerlucaslima</a>
+      <a href="https://ptlucaslima.pt" target="_blank" rel="noopener">ptlucaslima.pt</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
